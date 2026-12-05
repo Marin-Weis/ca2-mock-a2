@@ -30,8 +30,8 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y tidy && tidy -qe index.html
   # Single deploy job since we're just deploying
   deploy:
+    needs: ci-test
     environment:
-      needs: ci-test
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
