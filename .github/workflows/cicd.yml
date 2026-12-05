@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update && sudo apt-get install -y tidy -qe index.html
+      - run: sudo apt-get update && sudo apt-get install -y tidy && tidy -qe index.html
   # Single deploy job since we're just deploying
   deploy:
     environment:
