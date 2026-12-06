@@ -1,6 +1,6 @@
 #!/bin/bash
 if [ $# -eq 2 ]; then
-	echo "PASS"
+	echo "you did it"
 else 	
 	echo "FAIL"
 fi
